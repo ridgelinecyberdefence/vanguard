@@ -1,4 +1,4 @@
-# VanGuard DFIR Toolkit
+# VanGuard Architecture
 
 ## Project Overview
 

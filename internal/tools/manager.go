@@ -645,8 +645,8 @@ func (m *ToolManager) SetGitHubToken(token string) {
 }
 
 // SetVersion records the VanGuard version string for the GitHub User-Agent
-// header. Helps Anthropic / GitHub support identify the source of API
-// traffic when investigating rate-limit reports.
+// header. Helps GitHub support identify the source of API traffic when
+// investigating rate-limit reports.
 func (m *ToolManager) SetVersion(v string) {
 	m.version = v
 }

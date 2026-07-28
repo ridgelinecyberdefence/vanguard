@@ -186,6 +186,7 @@ VanGuard is built for environments where evidence integrity and operational secu
 | [Air-Gapped Deployment](docs/air-gapped-deployment.md) | Offline setup and update bundles |
 | [Contributing](CONTRIBUTING.md) | Development setup and contribution guidelines |
 | [Changelog](CHANGELOG.md) | Version history and release notes |
+| [Architecture](ARCHITECTURE.md) | Language stack, repository layout, and design decisions |
 
 ## Training
 
