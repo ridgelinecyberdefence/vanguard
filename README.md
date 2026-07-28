@@ -182,7 +182,7 @@ VanGuard is built for environments where evidence integrity and operational secu
 |----------|-------------|
 | [Installation Guide](docs/installation.md) | Download, build, and deploy |
 | [Quick Start](docs/quick-start.md) | First run and common workflows |
-| [User Guide](docs/user-guide.md) | Comprehensive reference for all modules |
+| [User Guide](docs/user-guide.md) | Reference for every module |
 | [Air-Gapped Deployment](docs/air-gapped-deployment.md) | Offline setup and update bundles |
 | [Contributing](CONTRIBUTING.md) | Development setup and contribution guidelines |
 | [Changelog](CHANGELOG.md) | Version history and release notes |
