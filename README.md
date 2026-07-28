@@ -187,4 +187,19 @@ VanGuard is built for environments where evidence integrity and operational secu
 | [Contributing](CONTRIBUTING.md) | Development setup and contribution guidelines |
 | [Changelog](CHANGELOG.md) | Version history and release notes |
 
-## Project Structure
+## Training
+
+VanGuard gives you the tooling. The Ridgeline courses teach the judgement that decides what to collect, in what order, and what the artifacts mean once you have them.
+
+| VanGuard capability | Course that teaches it |
+|---|---|
+| Quick Triage, first-responder collection | [Incident Triage and First Response](https://ridgelinecyber.com/training/courses/incident-triage-first-response/) |
+| Memory Forensics | [Endpoint Memory Forensic Investigation](https://ridgelinecyber.com/training/courses/applied-memory-forensics/) |
+| Disk Artifact Collection, Windows | [Windows Endpoint Investigation](https://ridgelinecyber.com/training/courses/windows-endpoint-investigation/) |
+| Disk Artifact Collection, Linux | [Linux Endpoint Investigation](https://ridgelinecyber.com/training/courses/linux-endpoint-investigation/) |
+| Velociraptor Operations and VQL | [Velociraptor for Endpoint Investigation](https://ridgelinecyber.com/training/courses/velociraptor-endpoint-investigation/) |
+| Threat Hunting and Scanning | [Microsoft 365 Threat Hunting](https://ridgelinecyber.com/training/courses/threat-hunting-m365/) |
+| Use cases: ransomware, BEC, lateral movement | [Cloud Incident Response](https://ridgelinecyber.com/training/courses/practical-ir/) |
+| KAPE targets and EZ Tools output | [KAPE and EZ Tools](https://ridgelinecyber.com/training/courses/kape-ez-tools/) |
+
+Every course has a free preview. No account or email required: [ridgelinecyber.com](https://ridgelinecyber.com/training/courses/)
